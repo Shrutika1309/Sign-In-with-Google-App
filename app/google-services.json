@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "19659295896",
+    "project_id": "shrutikas-login-app",
+    "storage_bucket": "shrutikas-login-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:19659295896:android:d25eb99c872fbe572ed4ed",
+        "android_client_info": {
+          "package_name": "com.example.firebaseloginapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "19659295896-esoji0nc2bf424a2jja6vfofs7gb5r52.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.firebaseloginapp",
+            "certificate_hash": "95a10846ff2d0b44426bb3488d0919962e2207f9"
+          }
+        },
+        {
+          "client_id": "19659295896-j6j721ltgv3c2pkp0lc53jg7pg9p7fcs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhcxcFgiLf3PzznmjYof-ZfMPQnxmn2O8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "19659295896-j6j721ltgv3c2pkp0lc53jg7pg9p7fcs.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
